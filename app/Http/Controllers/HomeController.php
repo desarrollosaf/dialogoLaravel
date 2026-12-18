@@ -152,6 +152,10 @@ class HomeController extends Controller
         return view('pages.violencia');
     }
 
+    public function nacionalidad(){
+        return view('pages.nacionalidad');
+    }
+
 
 
 
