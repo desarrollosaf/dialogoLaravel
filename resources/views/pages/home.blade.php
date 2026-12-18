@@ -35,17 +35,21 @@
         <h1 class="heading-3">Lo más reciente</h1>
         <div class="w-layout-blockcontainer container-2 w-container"></div>
         <p class="paragraph-2">
-            Violencia ácida contra mujeres: heridas que marcan vidas, justicia que no debe esperar
-        </p>
-        <p class="paragraph-3">24 de Noviembre 2026</p>
+            LXII Legislatura mexiquense respalda una sola nacionalidad para gobernar México y sus estados        </p>
+        <p class="paragraph-3">17 de Diciembre 2026</p>
         <p class="subtitulo-alfe-ique">
-           ¿Qué grado de malevolencia debe tener una persona para intentar borrar la identidad de otra con ácido o sustancias químicas?
-        </p>
-        <a href="/violencia_acida" class="button w-button">Leer artículo</a>
+Quien ocupe la encomienda pública de la presidencia de México o de una gobernatura, debe tener un compromiso legal directo con México y con el Estado de México, sin otros vínculos jurídicos que puedan interferir con sus responsabilidades, con la soberanía nacional o bien, con el mandato que le confiere la ciudadanía.        </p>
+        <a href="/nacionalidad-unica" class="button w-button">Leer artículo</a>
     </div>
     <div class="w-layout-blockcontainer container-3 w-container">
         <div id="w-node-_0da84a1c-8983-00ee-95bc-36e639afa07e-e0255d00" class="w-layout-layout quick-stack wf-layout-layout">
 
+            <div class="w-layout-cell cell-3"><img src="{{asset('/assets/violencia/img/hero-ataque.png')}}" loading="lazy" width="451" alt="" class="image">
+                <h1 class="heading-6">
+                    Violencia ácida contra mujeres: heridas que marcan vidas, justicia que no debe esperar
+                </h1>
+                <a href="/violencia_acida" class="button w-button">Leer artículo</a>
+            </div>
         
             <div class="w-layout-cell cell-3"><img src="{{asset('assets/palacioLegis/assets/palacio_home.png')}}" loading="lazy" width="451" alt="" class="image">
                 <h1 class="heading-6">Palacio Legislativo del Estado de México patrimonio parlamentario, histórico e institucional mexiquense</h1>
@@ -57,10 +61,6 @@
                 <a href="/leyes_con_enfoque_humano" class="button w-button">Leer artículo</a>
             </div>
 
-            <div class="w-layout-cell cell-3"><img src="{{asset('assets/salud/images/portada_doctores.jpg')}}" loading="lazy" width="451" alt="" class="image">
-                <h1 class="heading-6">Congreso mexiquense trabaja por tu salud y bienestar</h1>
-                <a href="/congreso-mexiquense-trabaja-por-tu-salud" class="button w-button">Leer artículo</a>
-            </div>
         </div>
     </div>
 </section>
